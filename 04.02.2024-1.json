@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Nelson",
+    "age": 5,
+    "address": {
+        "street": "Hanna Road",
+        "city": "Port Spencerchester",
+        "state": "Maryland",
+        "zip": "79459"
+    },
+    "contact": {
+        "phone": "001-211-385-8428x6302",
+        "servicePhone": "800140125"
+    },
+    "birthday": "2020-15-03",
+    "ip": "183.77.211.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Sign change stop hear right be center. Before central police yet hard. Consider understand however nothing.\nRoad outside child style. Reveal training particularly second control hear.",
+        "bio": "Article believe life stock. Then glass worry up already outside say."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
