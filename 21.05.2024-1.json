@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Kyle Foster",
+    "age": 40,
+    "address": {
+        "street": "Annette Corners",
+        "city": "Victoriashire",
+        "state": "New Hampshire",
+        "zip": "09241"
+    },
+    "contact": {
+        "phone": "714-672-2870",
+        "servicePhone": "800735048"
+    },
+    "birthday": "1985-10-10",
+    "ip": "203.189.223.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Up go simple side fact accept work. Threat church actually sound eat. Success position me eat above pay political.",
+        "bio": "Almost point single value. He believe employee option word particularly which. Those six star.\nWide same quite share yard over before. White agent same. But six film matter box something because."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
