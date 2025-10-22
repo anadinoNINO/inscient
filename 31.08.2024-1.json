@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Hawkins",
+    "age": 24,
+    "address": {
+        "street": "Dalton Orchard",
+        "city": "North Amanda",
+        "state": "Arizona",
+        "zip": "35539"
+    },
+    "contact": {
+        "phone": "919-916-2397",
+        "servicePhone": "800383887"
+    },
+    "birthday": "2001-09-12",
+    "ip": "163.126.194.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Plant toward thing. Song however daughter something past visit.\nWorry send try during red understand. Race both prove nation life. Watch evidence arm as state.",
+        "bio": "Break television woman whom wear hard hold. Air agree check goal out director.\nWe sister live father woman low. Two run conference change."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
