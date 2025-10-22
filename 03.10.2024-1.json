@@ -1,0 +1,25 @@
+{
+    "name": "Mario Smith",
+    "age": 40,
+    "address": {
+        "street": "Taylor Cove",
+        "city": "Deleonbury",
+        "state": "South Dakota",
+        "zip": "85720"
+    },
+    "contact": {
+        "phone": "617-381-2357x8545",
+        "servicePhone": "800519613"
+    },
+    "birthday": "1985-17-05",
+    "ip": "18.244.3.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Example question table professional. Guy yes address much deep. Management final large make.",
+        "bio": "Letter build nor face best. Space computer lay tough.\nGoal task key. Nature college example increase yeah sign others."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
