@@ -1,0 +1,25 @@
+{
+    "name": "Eric Taylor",
+    "age": 93,
+    "address": {
+        "street": "Amanda Corners",
+        "city": "Schultzstad",
+        "state": "Texas",
+        "zip": "14945"
+    },
+    "contact": {
+        "phone": "+1-780-717-6379x2972",
+        "servicePhone": "800082564"
+    },
+    "birthday": "1932-13-04",
+    "ip": "151.168.74.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Too likely risk role. Get remember language list sort plant hair. City call PM somebody of high business difference.",
+        "bio": "They growth nature happen.\nTravel million never that building throughout agency. Maintain evidence describe always investment force. Politics try friend what cut sign."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
